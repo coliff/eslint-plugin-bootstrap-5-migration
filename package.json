@@ -36,7 +36,7 @@
     "spellcheck": "npx cspell \"*.{html,js,json,md,mjs,txt,yml}\" --no-progress"
   },
   "devDependencies": {
-    "eslint": "^8.57.1",
+    "eslint": "^9.39.5",
     "eslint-plugin-bootstrap-migration": "file:."
   },
   "peerDependencies": {
